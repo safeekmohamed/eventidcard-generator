@@ -99,7 +99,7 @@ button{
     background:#ef6c00;
 }
 
-/* ---------- ID Card ---------- */
+
 
 .card{
     width:340px;
@@ -108,8 +108,7 @@ button{
     border-radius:20px;
     overflow:hidden;
     box-shadow:0 12px 25px rgba(0,0,0,.25);
-}/* ---------- Card Header ---------- */
-
+}
 .card-header{
     background:linear-gradient(135deg,#1565c0,#0d47a1);
     text-align:center;
@@ -117,7 +116,6 @@ button{
     color:#fff;
 }
 
-/* Event Logo */
 .logo{
     width:70px;
     height:70px;
@@ -139,7 +137,7 @@ button{
     opacity:.9;
 }
 
-/* Profile Image */
+
 #cardPhoto{
     width:120px;
     height:120px;
@@ -151,7 +149,7 @@ button{
     object-fit:cover;
 }
 
-/* Card Details */
+
 
 .details{
     padding:20px;
@@ -171,7 +169,6 @@ button{
     color:#1565c0;
 }
 
-/* Footer */
 
 .card::after{
     content:"VALID EVENT PASS";
@@ -184,7 +181,7 @@ button{
     letter-spacing:2px;
 }
 
-/* Hover Effect */
+
 
 .form-box:hover,
 .card-box:hover{
@@ -192,7 +189,7 @@ button{
     transition:.3s;
 }
 
-/* Mobile Responsive */
+
 
 @media(max-width:768px){
 
