@@ -1,0 +1,211 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#e3f2fd,#bbdefb);
+    padding:30px;
+}
+
+h1{
+    text-align:center;
+    color:#0d47a1;
+    margin-bottom:30px;
+    font-size:34px;
+    letter-spacing:1px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+}
+
+.form-box,
+.card-box{
+    flex:1;
+    background:#fff;
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.form-box h2{
+    text-align:center;
+    color:#1565c0;
+    margin-bottom:20px;
+}
+
+label{
+    display:block;
+    margin-top:15px;
+    margin-bottom:6px;
+    font-weight:bold;
+    color:#333;
+}
+
+input,
+select{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:15px;
+    transition:0.3s;
+}
+
+input:focus,
+select:focus{
+    outline:none;
+    border-color:#1565c0;
+    box-shadow:0 0 8px rgba(21,101,192,.3);
+}
+
+.buttons{
+    display:flex;
+    gap:15px;
+    margin-top:25px;
+}
+
+button{
+    flex:1;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    color:#fff;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#generate{
+    background:#1565c0;
+}
+
+#generate:hover{
+    background:#0d47a1;
+}
+
+#reset{
+    background:#fb8c00;
+}
+
+#reset:hover{
+    background:#ef6c00;
+}
+
+/* ---------- ID Card ---------- */
+
+.card{
+    width:340px;
+    margin:auto;
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 12px 25px rgba(0,0,0,.25);
+}/* ---------- Card Header ---------- */
+
+.card-header{
+    background:linear-gradient(135deg,#1565c0,#0d47a1);
+    text-align:center;
+    padding:20px;
+    color:#fff;
+}
+
+/* Event Logo */
+.logo{
+    width:70px;
+    height:70px;
+    display:block;
+    margin:0 auto 10px;
+    background:#fff;
+    border-radius:50%;
+    padding:5px;
+    object-fit:contain;
+}
+
+.card-header h2{
+    font-size:22px;
+    margin-bottom:5px;
+}
+
+.card-header p{
+    font-size:14px;
+    opacity:.9;
+}
+
+/* Profile Image */
+#cardPhoto{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    display:block;
+    margin:20px auto;
+    border:5px solid #1565c0;
+    background:#fff;
+    object-fit:cover;
+}
+
+/* Card Details */
+
+.details{
+    padding:20px;
+}
+
+.details p{
+    margin:10px 0;
+    padding:10px;
+    background:#f5f9ff;
+    border-left:4px solid #1565c0;
+    border-radius:8px;
+    color:#333;
+    font-size:15px;
+}
+
+.details b{
+    color:#1565c0;
+}
+
+/* Footer */
+
+.card::after{
+    content:"VALID EVENT PASS";
+    display:block;
+    background:#1565c0;
+    color:#fff;
+    text-align:center;
+    padding:12px;
+    font-weight:bold;
+    letter-spacing:2px;
+}
+
+/* Hover Effect */
+
+.form-box:hover,
+.card-box:hover{
+    transform:translateY(-5px);
+    transition:.3s;
+}
+
+/* Mobile Responsive */
+
+@media(max-width:768px){
+
+    .container{
+        flex-direction:column;
+    }
+
+    .card{
+        width:100%;
+        max-width:340px;
+    }
+
+    body{
+        padding:15px;
+    }
+}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event ID Card Generator</title>
+    <link rel="icon" type="image/png" href="images/eventlogo.png">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <h1>Event ID Card Generator</h1>
+
+    <div class="container">
+
+        <!-- Registration Form -->
+        <div class="form-box">
+
+            <h2>Registration Form</h2>
+
+            <label>Full Name</label>
+            <input type="text" id="name" placeholder="Enter Full Name">
+
+            <label>ID Number</label>
+            <input type="text" id="id" placeholder="Enter ID Number">
+
+            <label>Role</label>
+            <select id="role">
+                <option value="Participant">Participant</option>
+                <option value="Speaker">Speaker</option>
+                <option value="Volunteer">Volunteer</option>
+                <option value="Organizer">Organizer</option>
+                <option value="VIP">VIP</option>
+            </select>
+
+            <label>Email</label>
+            <input type="email" id="email" placeholder="Enter Email">
+
+            <label>Phone Number</label>
+            <input type="tel" id="phone" placeholder="Enter Phone Number">
+
+            <label>Event Date</label>
+            <input type="date" id="date">
+
+            <label>Venue</label>
+            <input type="text" id="venue" placeholder="Enter Venue">
+
+          
+
+            <div class="buttons">
+                <button type="button" id="generate">Generate</button>
+                <button type="reset" id="reset">Reset</button>
+            </div>
+
+        </div>
+
+        <!-- ID Card Preview -->
+        <div class="card-box">
+
+            <div class="card">
+
+                <div class="card-header">
+                    <h2>TECH EVENT 2026</h2>
+                    <p>Official Event Pass</p>
+                </div>
+
+                <img src="images/participant.png" id="cardPhoto" alt="Profile">
+
+                <div class="details">
+                    <p><b>Name :</b> <span id="cardName">Your Name</span></p>
+                    <p><b>ID :</b> <span id="cardId">EVT001</span></p>
+                    <p><b>Role :</b> <span id="cardRole">Participant</span></p>
+                    <p><b>Email :</b> <span id="cardEmail">example@gmail.com</span></p>
+                    <p><b>Phone :</b> <span id="cardPhone">9876543210</span></p>
+                    <p><b>Date :</b> <span id="cardDate">01-01-2026</span></p>
+                    <p><b>Venue :</b> <span id="cardVenue">Chennai</span></p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="Script.js"></script>
+
+</body>
+</html>
