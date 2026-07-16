@@ -1,7 +1,9 @@
 
+let count = 1;
+
 document.getElementById("generate").addEventListener("click", function () {
 
-
+    // Get Input Values
     let name = document.getElementById("name").value;
     let role = document.getElementById("role").value;
     let email = document.getElementById("email").value;
@@ -10,7 +12,11 @@ document.getElementById("generate").addEventListener("click", function () {
     let venue = document.getElementById("venue").value;
     let userId = document.getElementById("id").value;
 
+    
+    let eventId = "EVT" + String(count).padStart(3, "0");
+    count++;
 
+    
     document.getElementById("cardName").textContent =
         name || "Your Name";
 
@@ -32,7 +38,6 @@ document.getElementById("generate").addEventListener("click", function () {
     document.getElementById("cardVenue").textContent =
         venue || "Chennai";
 
- 
     if (role == "Participant") {
         document.getElementById("cardPhoto").src = "images/participant.png";
     }
@@ -70,6 +75,5 @@ document.getElementById("reset").addEventListener("click", function () {
     document.getElementById("cardDate").textContent = "01-01-2026";
     document.getElementById("cardVenue").textContent = "Chennai";
 
-    // Default Image
     document.getElementById("cardPhoto").src = "images/participant.png";
 });
