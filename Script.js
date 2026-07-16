@@ -1,10 +1,7 @@
-// Auto Event ID
-let count = 1;
 
-// Generate Button
 document.getElementById("generate").addEventListener("click", function () {
 
-    // Get Input Values
+
     let name = document.getElementById("name").value;
     let role = document.getElementById("role").value;
     let email = document.getElementById("email").value;
@@ -13,11 +10,7 @@ document.getElementById("generate").addEventListener("click", function () {
     let venue = document.getElementById("venue").value;
     let userId = document.getElementById("id").value;
 
-    // Auto Event ID
-    let eventId = "EVT" + String(count).padStart(3, "0");
-    count++;
 
-    // Display Details
     document.getElementById("cardName").textContent =
         name || "Your Name";
 
@@ -39,7 +32,7 @@ document.getElementById("generate").addEventListener("click", function () {
     document.getElementById("cardVenue").textContent =
         venue || "Chennai";
 
-    // Change Image Based on Role
+ 
     if (role == "Participant") {
         document.getElementById("cardPhoto").src = "images/participant.png";
     }
@@ -58,7 +51,7 @@ document.getElementById("generate").addEventListener("click", function () {
 
 });
 
-// Reset Button
+
 document.getElementById("reset").addEventListener("click", function () {
 
     document.getElementById("name").value = "";
