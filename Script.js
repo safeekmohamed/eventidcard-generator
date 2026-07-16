@@ -3,7 +3,7 @@ let count = 1;
 
 document.getElementById("generate").addEventListener("click", function () {
 
-    // Get Input Values
+    
     let name = document.getElementById("name").value;
     let role = document.getElementById("role").value;
     let email = document.getElementById("email").value;
